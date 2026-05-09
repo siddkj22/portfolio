@@ -230,6 +230,7 @@ const ProjectCard: React.FC<{ project: Project; index: number; total: number }> 
           0{index + 1}
         </div>
       </motion.div>
+      </div>
     </div>
   );
 };
